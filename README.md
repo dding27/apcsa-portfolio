@@ -1,15 +1,6 @@
-# Project Name
-> One-sentence description.
+# apcsa-portfolio
+AP Computer Science A Portfolio
 
-## What it does
-## How to run it
-## Sample run
-## AI log (required — 2-3 honest sentences)
-- What I asked:
-- What I took:
-- What I changed or rejected:
-- What I learned:
-## Reflection (5-8 sentences)
-1. Hardest bug:
-2. One design decision I defend:
-3. What I'd build next:
+Hi, my name is Daniel, and I am a senior at Punahou School.
+I am taking CS because my robotics teacher, Mr. Baffoe, told me it'd be a very interesting and fun class. 
+Someday, I hope I'll be able to build my own webpage if I ever decide to start a business.
